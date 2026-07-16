@@ -84,6 +84,7 @@ Calculated the average RFM values for each cluster to understand customer behavi
 
 ---
 
+
 ## 📈 Results
 
 The K-Means algorithm successfully segmented customers into distinct groups based on their purchasing behavior.
@@ -97,7 +98,23 @@ Example customer segments include:
 
 These segments help businesses create personalized marketing campaigns.
 
----
+### Elbow Method
+<img width="988" height="605" alt="image" src="https://github.com/user-attachments/assets/393b94eb-fedc-4d17-afb4-6dd7f93ef55d" />
+
+
+### Recency vs Monetary
+<img width="1082" height="682" alt="image" src="https://github.com/user-attachments/assets/44b5be40-00b6-4852-a833-4425b5b22c93" />
+
+
+### Frequency vs Monetary
+<img width="992" height="677" alt="image" src="https://github.com/user-attachments/assets/d7b5be93-9528-4062-83ce-7ef72d6930b4" />
+
+
+### Customers per Cluster
+<img width="1012" height="608" alt="image" src="https://github.com/user-attachments/assets/695cb9a9-99d9-4fb5-a9ed-45017966008a" />
+
+### Silhouette Score
+<img width="661" height="252" alt="image" src="https://github.com/user-attachments/assets/ea70e15b-da70-4552-9f69-96ff119c701b" />
 
 ## 💡 Marketing Recommendations
 
@@ -121,14 +138,27 @@ These segments help businesses create personalized marketing campaigns.
 - Send reminder emails.
 - Offer personalized incentives to return.
 
----
+## 💡 Marketing Recommendations
 
-## 📷 Sample Visualizations
+### Loyal Customers
+- Reward with loyalty programs.
+- Offer exclusive discounts.
+- Provide early access to new products.
 
-- Elbow Method
-- Customer Clusters
-- Cluster Distribution
-- RFM Feature Analysis
+### High-Value Customers
+- Recommend premium products.
+- Offer personalized promotions.
+- Encourage cross-selling and upselling.
+
+### New Customers
+- Send welcome offers.
+- Recommend popular products.
+- Build engagement through email campaigns.
+
+### At-Risk Customers
+- Provide win-back discounts.
+- Send reminder emails.
+- Offer personalized incentives to return.
 
 ---
 
